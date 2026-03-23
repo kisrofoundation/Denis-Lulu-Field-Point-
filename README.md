@@ -39,28 +39,6 @@ Is model ke according:
 
 ---
 
-## 📐 Mathematical Framework
-
-Field Equation:
-
-\[
-\Box \Phi + \alpha \Phi + \beta \Phi^3 = S(x^\mu)
-\]
-
-Source Term:
-
-\[
-S(x^\mu) = \kappa \delta^{(4)}(x^\mu - x^\mu_{DLP})
-\]
-
-Energy Density:
-
-\[
-\mathcal{E} = \frac{1}{2} (\partial_\mu \Phi)^2 + V(\Phi)
-\]
-
----
-
 ## 🔬 Scientific Motivation
 
 DLF framework attempt karta hai explain karne ke liye:
@@ -131,10 +109,10 @@ Dineshkumar ek independent researcher hain jo alternative theoretical physics fr
 
 ## ⭐ Contribute
 
-Agar aapko yeh project interesting lagta hai:
-- ⭐ Star kare  
-- 🧠 Discussion start kare  
-- 🤝 Collaborate kare  
+if you are interesting in this project then:
+- ⭐ Star this 
+- 🧠 Start Discussion 
+- 🤝 Start Collaborate 
 
 ---
 
@@ -145,11 +123,9 @@ MIT License
 
 ## ⚠️ Disclaimer
 
-Yeh project ek **early-stage theoretical hypothesis** hai.  
-- Experimental validation abhi nahi hai  
-- Mathematical framework evolving stage me hai  
-- Scientific discussion ke liye open hai  
+This project at only **early-stage theoretical hypothesis** .  
+- Experimental validation not available 
+- Mathematical framework evolving into early stage 
+- open for Scientific discussion 
 
 ---
-
-## 📂 Repository Structure
