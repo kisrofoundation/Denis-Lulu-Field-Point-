@@ -10,7 +10,7 @@
 
 ## 🚀 Overview
 
-**Denis Lulu Field (DLF)** one type of speculative theoretical framework whose  propose that universe is**floating density field** filled out, This field on scalar quantity.
+**Denis Lulu Field (DLF)** one type of speculative theoretical framework whose  propose that universe is **floating density field**. filled out, This field on scalar quantity.
 
 According to this model:
 - Universe is not empty vacuum 
@@ -57,7 +57,7 @@ authors:
 doi: 10.5281/zenodo.19178642
 date-released: 2026-03-23
 
-abstract: >
+abstract: 
   The Denis Lulu Field (DLF) is a speculative scalar field framework proposing
   that the universe is governed by a dynamic floating density medium. This field,
   originating from a hypothetical Denis Lulu Point, influences cosmic motion and
