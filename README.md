@@ -10,38 +10,29 @@
 
 ## 🚀 Overview
 
-**Denis Lulu Field (DLF)** ek speculative theoretical framework hai jo propose karta hai ki universe ek **floating density field** se filled hai. Yeh field ek scalar quantity \( \Phi(x^\mu) \) ke form me define hota hai jo spacetime ke har point par exist karta hai.
+**Denis Lulu Field (DLF)** one type of speculative theoretical framework whose  propose that universe is**floating density field** filled out, This field on scalar quantity.
 
-Is model ke according:
-- Universe empty vacuum nahi hai  
-- Sabhi cosmic structures ek **density medium** me embedded hain  
-- Motion sirf gravity nahi, balki **density gradients** se bhi governed hota hai  
+According to this model:
+- Universe is not empty vacuum 
+- All those are cosmic structures **density medium** embedded in 
+- Motions are not only gravity structure **density gradients** governed by them.
 
 ---
 
 ## 🌌 Core Concepts
 
 ### 🔹 Denis Lulu Point (DLP)
-- Ek hypothetical primordial source  
-- Pure universe me field generate karta hai  
+- one hypothetical primordial source  
+- field generate in whole universe 
 
 ### 🔹 Floating Density Field (DLF)
-- Scalar field: \( \Phi(x^\mu) \)  
-- Dynamic, nonlinear aur self-interacting  
-
-### 🔹 Motion Principle
-\[
-\vec{F}_{DLF} = -\nabla \Phi
-\]
-
-- Objects density gradients follow karte hain  
-- Cosmic motion = Density Flow + Gravity  
+- Dynamic, nonlinear and self-interacting   
 
 ---
 
 ## 🔬 Scientific Motivation
 
-DLF framework attempt karta hai explain karne ke liye:
+DLF framework attempt for explain purpose:
 - Dark matter–like effects  
 - Cosmic expansion behavior  
 - Large-scale structure formation  
@@ -95,8 +86,7 @@ Independent Researcher
 
 ## 🧠 Author Bio
 
-Dineshkumar ek independent researcher hain jo alternative theoretical physics frameworks par kaam kar rahe hain. Inka focus universe ke deep structure, gravity alternatives, aur field-based cosmological models par hai. Denis Lulu Field (DLF) unka ek original conceptual framework hai jo cosmic motion aur structure formation ko ek naye perspective se explain karne ki koshish karta hai.
-
+Dineshkumar Lalgi is an  independent researcher. Who works in alternative theoretical physics frameworks. Who's focused on deep structure of universe, gravity alternatives, and field-based cosmological models. Denis Lulu Field (DLF) is original conceptual framework. cosmic motion and gave new structure formation of perspective of explained in this journey.
 ---
 
 ## 📅 Status
